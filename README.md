@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Akm Elias Sunny 👋
 
-<!--
-**akmeliasunny/akmeliasunny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Graphic Design Mentor at Valiant Academy** · AI Creative · Brand Design
+📍 Dhaka, Bangladesh
 
-Here are some ideas to get you started:
+### What I do
+- 🎨 Brand identity, social media design and Photoshop manipulation
+- 🤖 AI-powered creative work: AI photography, image and video generation
+- 🎓 Teach graphic design, from foundations to commercial and AI design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Open to work
+I take on design projects from international clients: branding, social media creatives and AI visuals.
+
+### Tools
+Photoshop · Illustrator · Canva · Midjourney · Nano Banana · Claude
+
+### Contact
+📩 Message me here on GitHub for collaboration.
